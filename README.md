@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Shruthi Kairamkonda
 
-<!--
-**ShruthiKairamkonda/ShruthiKairamkonda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Senior QA Automation / AI Quality Engineering Architect
 
-Here are some ideas to get you started:
+QA professional with 14 years of experience in quality engineering and test automation, based in Dallas-Fort Worth, Texas.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Skills
+
+- **Test automation:** Playwright, Selenium, Cypress
+- **API testing:** API, Postman, REST Assured
+- **Performance testing:** JMeter, LoadRunner
+- **CI/CD:** Azure DevOps, CI/CD
+- **AI-assisted quality engineering:** Claude Code, Copilot, MCP
+- **Languages:** C#, Python, Java, JavaScript
+
+### Availability
+
+Available for freelance QA projects, remote across the US.
+
+### Connect
+
+- LinkedIn: [linkedin.com/in/shruthikairamkonda](https://www.linkedin.com/in/shruthikairamkonda)
