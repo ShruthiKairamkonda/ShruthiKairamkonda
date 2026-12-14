@@ -20,3 +20,18 @@ Available for freelance QA projects, remote across the US.
 ### Connect
 
 - LinkedIn: [linkedin.com/in/shruthikairamkonda](https://www.linkedin.com/in/shruthikairamkonda)
+
+### Framework Portfolio
+
+- BDD Cucumber
+- Selenium Java
+- Selenium Python
+- Selenium C# NUnit
+- Playwright
+- Cypress
+- API
+- AI-assisted
+
+### Additional Skills
+
+TestComplete, UFT, Katalon Studio, SoapUI, Sauce Labs, Swagger, Grafana, Datadog, Lighthouse, Power BI, Azure Data Factory, Jenkins, GitLab CI
