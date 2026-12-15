@@ -15,7 +15,7 @@ QA professional with 14 years of experience in quality engineering and test auto
 
 ### Availability
 
-Available for freelance QA projects, remote across the US.
+Available for full-time, C2C, part-time, and freelance QA projects, remote across the US.
 
 ### Connect
 
